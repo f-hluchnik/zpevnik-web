@@ -226,6 +226,17 @@ is shown if the gap, which the chord's width makes, is at least 0.4 em wide,
 and a narrower gap stays empty. A word that continues without a gap has no
 hyphen, in the book and here.
 
+**Swiping between songs** (`static/swipe.js`): on a touch screen, a swipe to
+the left opens the next song and one to the right the previous one, by clicking
+the links under the song, so the back button behaves as after a tap. The links
+stay: the swipe is only a shortcut. It is deliberately strict, so that a song
+does not change while it is sung (the numbers are constants of the script): a
+quick, mostly horizontal movement of one finger, not from the edge of the screen
+(the system's back gesture), and not on a zoomed page, on a song wider than the
+screen, or with text selected.
+Tried with emulated touch in Chromium; not on a real phone. There are no
+automated tests.
+
 **The font size** buttons (`static/songbook.js`) are hidden without JavaScript;
 the choice is remembered in the browser. The song reads the same without them.
 
